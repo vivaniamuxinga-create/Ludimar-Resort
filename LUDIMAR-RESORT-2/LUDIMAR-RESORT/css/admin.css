@@ -1,0 +1,47 @@
+/* LUDIMAR RESORT — admin.css (área administrativa: interface visual estática) */
+.adm{display:grid;grid-template-columns:250px 1fr;min-height:100vh;background:var(--mist)}
+.adm__side{background:var(--deep);color:#C9D6DD;padding:1.4rem 1rem;position:sticky;top:0;align-self:start;min-height:100vh}
+.adm__side .brand{font-size:1.4rem;margin-bottom:1.6rem;padding:0 .4rem}
+.adm__side nav{display:grid;gap:.2rem}
+.adm__side a{color:#D9E5EA;text-decoration:none;padding:.65rem .8rem;border-radius:8px;font-weight:600;font-size:.94rem}
+.adm__side a:hover{background:rgba(255,255,255,.1)}
+.adm__side a[aria-current="page"]{background:var(--amber);color:var(--deep)}
+.adm__side .back{margin-top:1.6rem;font-size:.88rem;color:#FFC27A}
+.adm__main{padding:clamp(1.2rem,3vw,2.4rem);min-width:0}
+.adm__main h1{font-size:2rem;margin-bottom:.2em}
+.adm__main > p.lead{margin-bottom:1.4rem}
+.adm .note{margin:0 0 1.6rem}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:1.6rem}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem}
+.kpi span{display:block;font-size:.88rem;color:var(--muted)}
+.kpi strong{display:block;font-family:var(--serif);font-size:2.1rem;color:var(--dusk);line-height:1.2}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.2rem 1.3rem;margin-bottom:1.4rem}
+.panel h2{font-size:1.4rem}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:560px}
+th,td{text-align:left;padding:.7rem .8rem;border-bottom:1px solid var(--line)}
+th{background:var(--mist);color:var(--dusk);font-weight:700;white-space:nowrap}
+td.empty{text-align:center;color:var(--muted);padding:1.6rem}
+.tag{display:inline-block;padding:.1rem .6rem;border-radius:999px;background:var(--mist);border:1px solid var(--line);font-size:.8rem;font-weight:600;color:var(--dusk)}
+.tag--ok{border-color:#2d8a57}
+.tag--warn{border-color:var(--amber)}
+.tag--no{border-color:#b3382c}
+
+
+.login-box{max-width:420px;margin:8vh auto;background:#fff;border-radius:16px;border:1px solid var(--line);padding:2rem}
+.login-wrap{min-height:100vh;background:linear-gradient(160deg,var(--deep),var(--dusk));padding:1rem}
+@media (max-width:900px){
+  .adm{grid-template-columns:1fr}
+  .adm__side{position:static;min-height:0}
+  .adm__side nav{grid-template-columns:repeat(2,1fr)}
+  .kpis{grid-template-columns:1fr 1fr}
+}
+@media (max-width:520px){.kpis{grid-template-columns:1fr}.adm__side nav{grid-template-columns:1fr}}
+.btn--small{padding:.3rem .8rem;font-size:.82rem;border-width:1.5px}
+.row-actions{display:flex;flex-wrap:wrap;gap:.4rem}
+.thumb{border-radius:6px;object-fit:cover}
+.adm__who{font-size:.88rem;margin:1.2rem .4rem 0;color:#C9D6DD}
+.adm__who strong{color:#fff}
+.linkbtn{background:none;border:0;padding:0;color:#FFC27A;text-decoration:underline;cursor:pointer;font:inherit}
+.panel .table-wrap table{min-width:520px}
+@media print{.adm__side,.panel form,.btn-row,.note{display:none}.adm{display:block}}

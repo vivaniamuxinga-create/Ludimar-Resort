@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservas | Administração Ludimar Resort</title>
+<meta name="description" content="Área administrativa do Ludimar Resort: gestão de reservas, alojamentos, pagamentos e relatórios.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsivo.css">
+<link rel="stylesheet" href="../css/admin.css">
+</head>
+<body data-page="reservas">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="adm">
+<aside class="adm__side">
+<a class="brand" href="../index.html"><img src="../assets/icons/logo.svg" width="40" height="40" alt=""><span>Ludimar<small>ADMIN</small></span></a>
+<nav aria-label="Navegação administrativa"><a href="dashboard.html">Dashboard</a><a href="reservas.html" aria-current="page">Reservas</a><a href="alojamentos.html" data-gerente>Alojamentos</a><a href="pagamentos.html">Pagamentos</a><a href="funcionarios.html" data-gerente>Funcionários</a><a href="reembolsos.html">Cancelamentos e reembolsos</a><a href="relatorios.html" data-gerente>Relatórios</a></nav>
+<a class="back" href="../index.html">← Voltar ao site</a>
+</aside>
+<main class="adm__main" id="conteudo">
+<h1>Reservas</h1>
+<p class="lead">Registo, consulta, edição, disponibilidade e histórico.</p>
+<p id="msg-acesso" class="note" hidden><strong>Acesso negado.</strong> Esta página é só para o perfil Gerente.</p>
+<div class="note"><strong>Dados guardados neste navegador.</strong> O acesso e os dados ficam apenas neste computador (localStorage). Não há servidor: não é segurança real nem partilha entre computadores. Faça cópias com os relatórios exportados.</div>
+<section class="panel"><h2>Registar ou editar reserva</h2>
+<form class="form form--2" id="form-reservas" action="#" method="post" novalidate>
+<input type="hidden" name="id">
+<div><label for="r-h">Hóspede</label><input id="r-h" name="hospede" type="text" required></div>
+<div><label for="r-a">Alojamento</label><select id="r-a" name="alojamento" required><option>—</option></select></div>
+<div><label for="r-e">Entrada</label><input id="r-e" name="entrada" type="date" required></div>
+<div><label for="r-s">Saída</label><input id="r-s" name="saida" type="date" required></div>
+<div><label for="r-o">Origem da reserva</label><select id="r-o" name="origem" ><option>Telefone</option><option>E-mail</option><option>Presencial</option><option>Redes sociais</option><option>Site</option><option>Agência</option></select></div>
+<div><label for="r-st">Estado</label><select id="r-st" name="estado" ><option>Pendente</option><option>Confirmada</option><option>Cancelada</option></select></div>
+<div class="full"><button class="btn btn--dark" type="submit">Guardar reserva</button> <button class="btn btn--line" type="button" data-cancel hidden>Cancelar edição</button><p class="form-status" role="status" aria-live="polite"></p></div>
+</form></section>
+<section class="panel"><h2>Consulta</h2>
+<div class="toolbar"><div><label for="q1">Procurar hóspede</label><input id="q1" name="q1" type="search" ></div><div><label for="f1">Estado</label><select id="f1"><option>Todos</option><option>Pendente</option><option>Confirmada</option><option>Cancelada</option></select></div><div><label for="f2">Origem</label><select id="f2"><option>Todas</option><option>Telefone</option><option>E-mail</option><option>Presencial</option><option>Redes sociais</option><option>Site</option><option>Agência</option></select></div></div>
+<div class="table-wrap"><table id="tb-reservas"></table></div></section>
+<section class="panel"><h2>Disponibilidade</h2>
+<form class="form form--2" id="form-disp" action="#" novalidate><div><label for="d1">De</label><input id="d1" name="de" type="date" required></div><div><label for="d2">Até</label><input id="d2" name="ate" type="date" required></div><div class="full"><button class="btn btn--dark" type="submit">Ver disponibilidade</button></div></form>
+<div id="res-disp" role="status" aria-live="polite" class="table-wrap" style="margin-top:1rem"></div></section>
+<section class="panel"><h2>Histórico</h2><div class="table-wrap"><table id="tb-hist"></table></div></section>
+</main>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

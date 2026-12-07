@@ -1,0 +1,45 @@
+/* LUDIMAR RESORT — responsivo.css (tablet e telemóvel) */
+
+@media (max-width:1020px){
+  .grid--4{grid-template-columns:repeat(2,1fr)}
+  .gallery--home{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav a{padding:.5rem .55rem;font-size:.9rem}
+}
+
+@media (max-width:860px){
+  .nav-button{display:inline-block}
+  .nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--deep);padding:.6rem 1.2rem 1.2rem;border-bottom:1px solid rgba(255,255,255,.12)}
+  .nav a{padding:.9rem .4rem;font-size:1rem;border-bottom:1px solid rgba(255,255,255,.08);border-radius:0}
+  .nav a[aria-current="page"]{box-shadow:none;color:#FFC27A;background:none}
+  .nav .btn{margin:.9rem 0 0;text-align:center;border-bottom:0;border-radius:999px;padding:.85rem 1rem}
+  .site-header .container{position:relative}
+
+  .hero .container{grid-template-columns:1fr;gap:1rem}
+  .hero__photo{max-height:440px;aspect-ratio:4/4.2;--radius-arch:160px}
+  .split{grid-template-columns:1fr}
+  .split__img{max-height:420px;aspect-ratio:4/4.2}
+  .grid--3{grid-template-columns:1fr 1fr}
+  .stat-list{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+}
+
+@media (max-width:600px){
+  body{font-size:1rem}
+  .grid--2,.grid--3,.grid--4{grid-template-columns:1fr}
+  .gallery,.gallery--home{grid-template-columns:1fr}
+  .gallery img{aspect-ratio:4/4.6}
+  .form--2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .sitemap-list{columns:1}
+  .btn{width:100%;text-align:center}
+  .btn-row{flex-direction:column}
+  .nav-button{padding:.5rem .7rem}
+  .brand{font-size:1.4rem}
+  .card--arch .card__img{border-radius:120px 120px 0 0}
+}
+
+@media print{
+  .site-header,.site-footer,.cta-band,.nav-button{display:none}
+  body{color:#000}
+}
