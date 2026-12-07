@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar | Administração Ludimar Resort</title>
+<meta name="description" content="Acesso à área administrativa do Ludimar Resort.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+<link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/responsivo.css"><link rel="stylesheet" href="../css/admin.css">
+</head><body data-page="login">
+<div class="login-wrap"><main class="login-box">
+<h1 style="font-size:2rem">Administração</h1>
+<p id="login-intro">Acesso reservado à equipa do Ludimar Resort.</p>
+<form class="form" id="form-login" action="#" method="post" novalidate>
+<div><label for="u">Utilizador</label><input id="u" name="utilizador" type="text" autocomplete="username" required></div>
+<div><label for="p">Palavra-passe</label><input id="p" name="pw" type="password" autocomplete="current-password" required></div>
+<button class="btn btn--amber" type="submit">Entrar</button>
+<p class="form-status" role="status" aria-live="polite"></p>
+</form>
+<form class="form" id="form-setup" action="#" method="post" novalidate>
+<div><label for="s-n">Nome do gerente</label><input id="s-n" name="nome" type="text" required></div>
+<div><label for="s-u">Utilizador</label><input id="s-u" name="utilizador" type="text" autocomplete="username" required></div>
+<div><label for="s-p">Palavra-passe (mínimo 6 caracteres)</label><input id="s-p" name="pw" type="password" autocomplete="new-password" required></div>
+<button class="btn btn--amber" type="submit">Criar conta de gerente</button>
+<p class="form-status" role="status" aria-live="polite"></p>
+</form>
+<div class="note" style="margin-top:1.2rem"><strong>Aviso.</strong> O acesso é verificado no próprio navegador. Serve para separar perfis (gerente e funcionário), mas não protege contra quem tenha acesso ao computador.</div>
+<p style="margin-top:1rem"><a href="../index.html">← Voltar ao site</a></p>
+</main></div>
+<script src="../js/common.js"></script><script src="../js/admin.js"></script>
+</body></html>

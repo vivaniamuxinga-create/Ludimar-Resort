@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funcionários | Administração Ludimar Resort</title>
+<meta name="description" content="Área administrativa do Ludimar Resort: gestão de reservas, alojamentos, pagamentos e relatórios.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsivo.css">
+<link rel="stylesheet" href="../css/admin.css">
+</head>
+<body data-page="funcionarios">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="adm">
+<aside class="adm__side">
+<a class="brand" href="../index.html"><img src="../assets/icons/logo.svg" width="40" height="40" alt=""><span>Ludimar<small>ADMIN</small></span></a>
+<nav aria-label="Navegação administrativa"><a href="dashboard.html">Dashboard</a><a href="reservas.html">Reservas</a><a href="alojamentos.html" data-gerente>Alojamentos</a><a href="pagamentos.html">Pagamentos</a><a href="funcionarios.html" data-gerente aria-current="page">Funcionários</a><a href="reembolsos.html">Cancelamentos e reembolsos</a><a href="relatorios.html" data-gerente>Relatórios</a></nav>
+<a class="back" href="../index.html">← Voltar ao site</a>
+</aside>
+<main class="adm__main" id="conteudo">
+<h1>Funcionários</h1>
+<p class="lead">Contas, perfis e histórico de actividade. Só para o Gerente.</p>
+<p id="msg-acesso" class="note" hidden><strong>Acesso negado.</strong> Esta página é só para o perfil Gerente.</p>
+<div class="note"><strong>Dados guardados neste navegador.</strong> O acesso e os dados ficam apenas neste computador (localStorage). Não há servidor: não é segurança real nem partilha entre computadores. Faça cópias com os relatórios exportados.</div>
+<section class="panel"><h2>Permissões por perfil</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Operação</th><th scope="col">Gerente</th><th scope="col">Funcionário</th></tr></thead><tbody>
+<tr><td>Registar e consultar reservas</td><td><span class="tag tag--ok">Permitido</span></td><td><span class="tag tag--ok">Permitido</span></td></tr>
+<tr><td>Registar pagamentos</td><td><span class="tag tag--ok">Permitido</span></td><td><span class="tag tag--ok">Permitido</span></td></tr>
+<tr><td>Pedir cancelamentos e reembolsos</td><td><span class="tag tag--ok">Permitido</span></td><td><span class="tag tag--ok">Permitido</span></td></tr>
+<tr><td>Autorizar ou recusar reembolsos</td><td><span class="tag tag--ok">Permitido</span></td><td><span class="tag tag--no">Não permitido</span></td></tr>
+<tr><td>Eliminar registos</td><td><span class="tag tag--ok">Permitido</span></td><td><span class="tag tag--no">Não permitido</span></td></tr>
+<tr><td>Gerir alojamentos, contas e relatórios</td><td><span class="tag tag--ok">Permitido</span></td><td><span class="tag tag--no">Não permitido</span></td></tr>
+</tbody></table></div></section>
+<section class="panel"><h2>Criar ou editar conta</h2>
+<form class="form form--2" id="form-funcionarios" action="#" method="post" novalidate>
+<input type="hidden" name="id">
+<div><label for="f-n">Nome</label><input id="f-n" name="nome" type="text" required></div>
+<div><label for="f-u">Utilizador</label><input id="f-u" name="utilizador" type="text" required autocomplete="off"></div>
+<div><label for="f-p">Palavra-passe (mín. 6; em branco ao editar mantém a actual)</label><input id="f-p" name="pw" type="password" required autocomplete="new-password"></div>
+<div><label for="f-pf">Perfil</label><select id="f-pf" name="perfil" ><option>Funcionário</option><option>Gerente</option></select></div>
+<div><label for="f-e">Estado</label><select id="f-e" name="estado" ><option>Ativo</option><option>Inativo</option></select></div>
+<div class="full"><button class="btn btn--dark" type="submit">Guardar conta</button> <button class="btn btn--line" type="button" data-cancel hidden>Cancelar edição</button><p class="form-status" role="status" aria-live="polite"></p></div>
+</form></section>
+<section class="panel"><h2>Contas</h2><div class="table-wrap"><table id="tb-funcionarios"></table></div></section>
+<section class="panel"><h2>Histórico de actividades</h2><div class="table-wrap"><table id="tb-atividades"></table></div></section>
+</main>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

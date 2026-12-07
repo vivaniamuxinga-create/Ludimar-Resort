@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alojamentos | Administração Ludimar Resort</title>
+<meta name="description" content="Área administrativa do Ludimar Resort: gestão de reservas, alojamentos, pagamentos e relatórios.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsivo.css">
+<link rel="stylesheet" href="../css/admin.css">
+</head>
+<body data-page="alojamentos">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="adm">
+<aside class="adm__side">
+<a class="brand" href="../index.html"><img src="../assets/icons/logo.svg" width="40" height="40" alt=""><span>Ludimar<small>ADMIN</small></span></a>
+<nav aria-label="Navegação administrativa"><a href="dashboard.html">Dashboard</a><a href="reservas.html">Reservas</a><a href="alojamentos.html" data-gerente aria-current="page">Alojamentos</a><a href="pagamentos.html">Pagamentos</a><a href="funcionarios.html" data-gerente>Funcionários</a><a href="reembolsos.html">Cancelamentos e reembolsos</a><a href="relatorios.html" data-gerente>Relatórios</a></nav>
+<a class="back" href="../index.html">← Voltar ao site</a>
+</aside>
+<main class="adm__main" id="conteudo">
+<h1>Alojamentos</h1>
+<p class="lead">Características, preços, estado e fotografias. Só para o Gerente.</p>
+<p id="msg-acesso" class="note" hidden><strong>Acesso negado.</strong> Esta página é só para o perfil Gerente.</p>
+<div class="note"><strong>Dados guardados neste navegador.</strong> O acesso e os dados ficam apenas neste computador (localStorage). Não há servidor: não é segurança real nem partilha entre computadores. Faça cópias com os relatórios exportados.</div>
+<section class="panel"><h2>Registar ou editar alojamento</h2>
+<form class="form form--2" id="form-alojamentos" action="#" method="post" novalidate>
+<input type="hidden" name="id">
+<div><label for="a-n">Nome</label><input id="a-n" name="nome" type="text" required></div>
+<div><label for="a-p">Preço por noite (Kz)</label><input id="a-p" name="preco" type="number" min="0" step="any" required></div>
+<div><label for="a-e">Estado</label><select id="a-e" name="estado" ><option>Disponível</option><option>Indisponível</option></select></div>
+<div><label for="a-f">Fotografia (opcional)</label><input id="a-f" name="fotoficheiro" type="file" accept="image/*"></div>
+<div class="full"><label for="a-c">Características</label><textarea id="a-c" name="caracteristicas"></textarea></div>
+<div class="full"><button class="btn btn--dark" type="submit">Guardar alojamento</button> <button class="btn btn--line" type="button" data-cancel hidden>Cancelar edição</button><p class="form-status" role="status" aria-live="polite"></p></div>
+</form></section>
+<section class="panel"><h2>Alojamentos registados</h2><div class="table-wrap"><table id="tb-alojamentos"></table></div></section>
+</main>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>
